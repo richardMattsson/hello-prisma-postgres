@@ -1,0 +1,16 @@
+/*
+  Warnings:
+
+  - You are about to drop the `Test` table. If the table is not empty, all the data it contains will be lost.
+
+*/
+-- DropTable
+DROP TABLE "Test";
+
+-- CreateTable
+CREATE TABLE "Test2" (
+    "id" SERIAL NOT NULL,
+    "test" TEXT,
+
+    CONSTRAINT "Test2_pkey" PRIMARY KEY ("id")
+);
